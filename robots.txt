@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lubimcevmiroslav43-web.github.io/Apex-Site/sitemap.xml
