@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><radialGradient id="g"><stop stop-color="#c5d5ff"/><stop offset="1" stop-color="#7699ff"/></radialGradient><filter id="b"><feGaussianBlur stdDeviation="3" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="64" height="64" rx="19" fill="#0d1528"/>
+  <g filter="url(#b)" fill="url(#g)"><circle cx="18" cy="33" r="5.2"/><circle cx="32" cy="33" r="5.2"/><circle cx="46" cy="33" r="5.2"/></g>
+</svg>
