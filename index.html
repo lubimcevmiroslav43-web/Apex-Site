@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#050507">
+<meta name="theme-color" content="#080812">
 <meta name="description" content="Апекс ИИ — универсальный ИИ-помощник для идей, учёбы, математики и повседневных задач. Официальная страница проекта.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://lubimcevmiroslav43-web.github.io/Apex-Site/">
@@ -13,193 +13,56 @@
 <meta property="og:title" content="Апекс ИИ — твой ИИ-помощник">
 <meta property="og:description" content="Твой ИИ-помощник для вопросов, учёбы, идей и творчества.">
 <meta property="og:url" content="https://lubimcevmiroslav43-web.github.io/Apex-Site/">
-<title>Апекс ИИ — твой ИИ-помощник</title>
+<title>Апекс ИИ — умный помощник рядом</title>
 <style>
-:root{color-scheme:dark;--bg:#050507;--card:#101014;--line:#23232a;--text:#f6f6f8;--muted:#9a9aa6;--grad:linear-gradient(100deg,#3b82f6,#9b72f2 55%,#f0708a)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1120px,calc(100% - 36px));margin:0 auto}
-header{position:fixed;top:12px;left:0;right:0;z-index:9}
-.nav{display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 10px 0 18px;border:1px solid var(--line);border-radius:99px;background:rgba(14,14,18,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700}
-.brand svg{width:28px;height:28px}
-nav{display:flex;gap:28px;font-size:14px;color:var(--muted)}
-nav a:hover{color:var(--text)}
-.btn{display:inline-block;padding:14px 26px;border-radius:99px;background:var(--text);color:var(--bg);font-weight:700;transition:transform .25s}
-.btn:hover{transform:translateY(-3px)}
-.btn.ghost{background:none;color:var(--text);border:1px solid var(--line)}
-.nav .btn{padding:8px 18px;font-size:14px}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;min-height:100vh;padding:120px 0 60px;position:relative}
-.glow{position:absolute;width:520px;height:520px;border-radius:50%;background:var(--grad);filter:blur(140px);opacity:.2;right:-80px;top:16%;pointer-events:none;animation:drift 12s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate(-90px,60px) scale(1.15)}}
-.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:13px;color:var(--muted)}
-.pill i{width:7px;height:7px;border-radius:50%;background:var(--grad);box-shadow:0 0 12px #9b72f2;animation:blink 1.6s ease-in-out infinite}
-@keyframes blink{50%{opacity:.3}}
-h1{font-size:clamp(44px,7.4vw,86px);line-height:1.03;letter-spacing:-.045em;margin:22px 0}
-h1 span,h2 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{max-width:520px;color:var(--muted);font-size:19px;margin:0}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.phone{position:relative;justify-self:center;width:min(320px,100%);height:620px;border-radius:48px;border:9px solid #17171c;outline:1px solid #34343d;background:#0a0a0d;display:flex;flex-direction:column;padding:20px 16px 16px;box-shadow:0 50px 100px rgba(0,0,0,.7),0 0 90px rgba(123,110,242,.18);animation:float 7s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-14px)}}
-.bar{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
-.bar svg{width:22px;height:22px}
-.chat{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;overflow:hidden;padding:12px 0;font-size:14px}
-.me{align-self:flex-end;max-width:85%;background:#1d1d23;padding:10px 14px;border-radius:20px}
-.ai{max-width:95%;white-space:pre-line;min-height:24px}
-.field{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:99px;padding:8px 8px 8px 18px;color:var(--muted);font-size:14px}
-.field b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--text);color:var(--bg)}
-section{padding:80px 0}
-h2{font-size:clamp(32px,5vw,52px);line-height:1.1;letter-spacing:-.035em;margin:0 0 14px;text-align:center}
-.sub{text-align:center;color:var(--muted);margin:0 auto 40px;max-width:520px}
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
-.card{grid-column:span 2;position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;min-height:210px;transition:transform .3s,border-color .3s}
-.card::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--x,50%) var(--y,0),rgba(155,114,242,.2),transparent);opacity:0;transition:opacity .3s}
-.card:hover{transform:translateY(-5px);border-color:#43434f}
-.card:hover::before{opacity:1}
-.card.big{grid-column:span 3}
-.ico{font-size:30px;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
-.card h3{margin:34px 0 8px;font-size:21px;letter-spacing:-.01em}
-.card p{margin:0;color:var(--muted);font-size:15px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
-.step{border-top:1px solid var(--line);padding-top:20px;counter-increment:s}
-.step::before{content:"0" counter(s);font-size:13px;color:var(--muted)}
-.step h3{margin:8px 0}
-.step p{margin:0;color:var(--muted)}
-.faq{max-width:720px;margin:0 auto}
-details{border-bottom:1px solid var(--line);padding:6px 0}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-size:18px;font-weight:600}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--muted);transition:transform .25s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{margin:0 0 18px;color:var(--muted)}
-.cta{position:relative;overflow:hidden;text-align:center;border:1px solid var(--line);border-radius:40px;padding:74px 22px;background:radial-gradient(120% 140% at 50% 120%,rgba(123,110,242,.38),transparent 62%),var(--card)}
-.cta svg{width:74px;height:74px}
-.cta h2{margin-top:18px}
-.off{opacity:.7}
-.off:hover{transform:none}
-footer{border-top:1px solid var(--line);padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13px}
-.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
-.js .rv.in{opacity:1;transform:none}
-@media(max-width:860px){
-  nav{display:none}
-  .hero{grid-template-columns:1fr;text-align:center;padding-top:118px}
-  .lead{margin:0 auto}
-  .actions{justify-content:center}
-  .phone{height:560px;margin-top:10px}
-  .card,.card.big{grid-column:span 6;min-height:0}
-  .steps{grid-template-columns:1fr}
-  section{padding:56px 0}
-}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:root{color-scheme:dark;--bg:#080812;--panel:#11111e;--line:rgba(255,255,255,.1);--muted:#a6a6ba;--white:#f8f8ff;--blue:#6c8cff;--violet:#a77bff;--pink:#ff7fba;--cyan:#68e4ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 12% 8%,rgba(108,140,255,.15),transparent 34%),radial-gradient(ellipse at 88% 32%,rgba(167,123,255,.13),transparent 32%),radial-gradient(ellipse at 52% 100%,rgba(255,127,186,.08),transparent 40%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 38px));margin:auto}
+header{position:fixed;top:14px;left:0;right:0;z-index:20}.nav{height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 12px 0 20px;border:1px solid var(--line);border-radius:22px;background:rgba(15,15,28,.76);backdrop-filter:blur(22px);box-shadow:0 12px 40px #0005}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.4px}.brand svg{width:32px;height:32px;overflow:visible}.brand-name{font-size:17px}.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:1.6px;line-height:1;text-transform:uppercase;margin-top:1px}
+nav{display:flex;gap:30px;color:#c4c4d5;font-size:13px;font-weight:600}nav a:hover{color:white}.nav-right{display:flex;align-items:center;gap:12px}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:14px;background:linear-gradient(110deg,#7895ff,#a77bff 60%,#e58bd0);color:white;font-weight:750;font-size:13px;box-shadow:0 8px 26px #8a7cff35;transition:transform .25s,filter .25s}.nav-cta:hover,.button:hover{transform:translateY(-3px);filter:brightness(1.12)}.menu-toggle{display:none;background:#ffffff0d;border:1px solid var(--line);color:white;border-radius:12px;width:42px;height:42px;font-size:21px}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:50px;padding:138px 0 74px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 13px;border:1px solid #8e8dff38;background:#8e8dff0d;border-radius:99px;color:#d4d1ff;font-size:12px;font-weight:650}.live-dot{height:7px;width:7px;background:#73f0b5;border-radius:50%;box-shadow:0 0 14px #73f0b5;animation:pulse 1.5s infinite}@keyframes pulse{50%{opacity:.35;box-shadow:0 0 3px #73f0b5}}
+h1{font-size:clamp(48px,7vw,88px);line-height:.99;letter-spacing:-.065em;margin:24px 0 20px;font-weight:850}h1 em{font-style:normal;background:linear-gradient(100deg,#91aaff,#c18bff 55%,#ff9bce);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{max-width:560px;color:#b1b1c5;font-size:18px;line-height:1.7}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.button.secondary{background:#ffffff09;border:1px solid var(--line);box-shadow:none}.tiny-note{margin-top:24px;color:#77788f;font-size:12px}
+.visual{position:relative;min-height:620px;display:grid;place-items:center}.orbital{position:absolute;width:480px;height:480px;border:1px solid #a68dff22;border-radius:50%;animation:spin 34s linear infinite}.orbital:before,.orbital:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:#a98cff;box-shadow:0 0 22px 6px #9a7aff70}.orbital:before{top:48px;left:70px}.orbital:after{bottom:42px;right:56px;background:#79b9ff;box-shadow:0 0 22px 6px #79b9ff70}@keyframes spin{to{transform:rotate(360deg)}}
+.phone{position:relative;z-index:2;width:min(350px,88vw);height:590px;padding:13px;border:1px solid #ffffff27;border-radius:38px;background:linear-gradient(145deg,#27263a,#0d0e19 35%,#151525);box-shadow:0 45px 110px #000b,0 0 90px #9b7aff20;transform:rotate(-3deg);animation:phoneFloat 6s ease-in-out infinite}@keyframes phoneFloat{50%{transform:translateY(-13px) rotate(1deg)}}
+.screen{height:100%;border-radius:28px;background:linear-gradient(160deg,#111322,#0b0c16);overflow:hidden;padding:18px 15px;position:relative}.screen-top{display:flex;align-items:center;justify-content:space-between;padding:3px 1px 17px;border-bottom:1px solid #ffffff10}.mini-brand{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:750}.mini-brand svg{width:24px;height:24px}.dots{display:flex;align-items:center;justify-content:center;gap:7px;height:38px}.dots i{display:block;width:9px;height:9px;border-radius:50%;background:var(--blue);box-shadow:0 0 13px currentColor;animation:dotDance 1s ease-in-out infinite}.dots i:nth-child(2){background:var(--violet);animation-delay:.15s}.dots i:nth-child(3){background:var(--pink);animation-delay:.3s}@keyframes dotDance{0%,100%{transform:translateY(3px) scale(.8);opacity:.65}50%{transform:translateY(-5px) scale(1.18);opacity:1}}
+.chat-head{padding:18px 2px 9px}.chat-head strong{font-size:16px}.chat-head span{display:block;color:#777990;font-size:11px}.bubble{font-size:12px;line-height:1.55;padding:11px 13px;border-radius:15px;margin:12px 0;max-width:94%}.bubble.user{margin-left:auto;background:linear-gradient(120deg,#4c5dba,#7855a8);border-bottom-right-radius:5px}.bubble.bot{background:#1b1c2b;border:1px solid #ffffff0b;border-bottom-left-radius:5px;color:#e3e3f0}.typing{display:flex;gap:5px;align-items:center;padding:8px 12px;color:#9293ac;font-size:11px}.typing i{width:5px;height:5px;border-radius:50%;background:#a98cff;animation:typing .8s infinite alternate}.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}@keyframes typing{to{opacity:.2;transform:translateY(-3px)}}
+.app-menu{margin-top:19px;border:1px solid #ffffff12;background:#ffffff06;border-radius:17px;padding:11px}.menu-title{font-size:10px;color:#777990;letter-spacing:1px;text-transform:uppercase;margin:0 0 8px 4px}.menu-items{display:grid;grid-template-columns:1fr 1fr;gap:7px}.menu-item{display:flex;align-items:center;gap:8px;background:#ffffff08;border:1px solid #ffffff08;border-radius:10px;padding:8px 7px;font-size:10px;color:#d9d9e8}.menu-item b{font-size:13px;color:#bda4ff}.menu-item.active{border-color:#a98cff70;background:#a98cff16}.phone-caption{position:absolute;bottom:15px;left:0;right:0;text-align:center;color:#777990;font-size:10px;letter-spacing:1.4px;text-transform:uppercase}
+.float-tag{position:absolute;z-index:3;padding:11px 15px;border:1px solid #ffffff18;background:#171728dd;backdrop-filter:blur(10px);border-radius:14px;box-shadow:0 15px 40px #0005;font-size:11px;color:#deddf1;animation:tagFloat 5s ease-in-out infinite}.float-tag.one{top:15%;right:0}.float-tag.two{bottom:16%;left:0;animation-delay:-2s}@keyframes tagFloat{50%{transform:translateY(-9px)}}
+section{padding:95px 0}.section-kicker{text-align:center;color:#a98cff;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}h2{text-align:center;font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.05em;margin:13px 0 14px}h2 span{background:linear-gradient(100deg,#91aaff,#c18bff 60%,#ff9bce);-webkit-background-clip:text;background-clip:text;color:transparent}.section-sub{max-width:570px;text-align:center;color:var(--muted);margin:0 auto 46px;font-size:15px}
+.features{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.feature{grid-column:span 4;min-height:230px;padding:26px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#171727,#10101b);position:relative;overflow:hidden;transition:transform .3s,border-color .3s}.feature:hover{transform:translateY(-6px);border-color:#a98cff60}.feature:after{content:"";position:absolute;width:170px;height:170px;right:-80px;top:-85px;background:#9c7aff20;filter:blur(35px);border-radius:50%}.feature.wide{grid-column:span 6}.feature-icon{width:45px;height:45px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#7895ff25,#bd83ff25);border:1px solid #a98cff30;color:#c7b5ff;font-size:21px}.feature h3{margin:24px 0 7px;font-size:19px}.feature p{margin:0;color:var(--muted);font-size:13px;max-width:330px}
+.showcase{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px;padding:30px 0}.showcase-copy h2{text-align:left}.showcase-copy p{color:var(--muted);max-width:480px}.checklist{display:grid;gap:13px;margin-top:25px}.check{display:flex;gap:12px;align-items:center;color:#dadae8;font-size:14px}.check i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#7ee8b31b;color:#7ee8b3;font-style:normal}
+.demo-panel{padding:24px;border:1px solid var(--line);border-radius:27px;background:linear-gradient(145deg,#19192a,#10101b);box-shadow:0 30px 70px #0005}.demo-panel-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:17px}.demo-panel-top strong{font-size:14px}.demo-panel-top span{font-size:11px;color:#8e90a8}.demo-row{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid #ffffff0a}.demo-row:last-child{border:0}.demo-icon{width:40px;height:40px;display:grid;place-items:center;border-radius:13px;background:#9d83ff18;color:#c8b7ff;font-size:18px}.demo-row b{display:block;font-size:13px}.demo-row small{color:#85869e;font-size:11px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:25px;border:1px solid var(--line);border-radius:21px;background:#11111c}.step-num{font-size:11px;color:#a98cff;letter-spacing:1.5px;font-weight:800}.step h3{margin:15px 0 7px}.step p{margin:0;color:var(--muted);font-size:13px}
+.faq{max-width:760px;margin:auto}details{border-bottom:1px solid var(--line)}summary{list-style:none;cursor:pointer;padding:20px 2px;display:flex;justify-content:space-between;gap:20px;font-weight:650}summary::-webkit-details-marker{display:none}summary:after{content:"＋";color:#a98cff}details[open] summary:after{content:"−"}details p{color:var(--muted);font-size:14px;margin:0 0 20px}
+.cta{position:relative;overflow:hidden;text-align:center;border:1px solid #a98cff30;border-radius:32px;padding:70px 20px;background:radial-gradient(ellipse at 50% 120%,#9274ff35,transparent 58%),linear-gradient(145deg,#17172a,#10101a)}.cta .dots{margin-bottom:10px}.cta p{color:var(--muted);margin:0 auto 25px;max-width:520px}.soon{display:inline-flex;padding:13px 20px;border-radius:14px;background:#ffffff0b;border:1px solid var(--line);color:#c6c6d8;font-weight:700;font-size:13px}
+footer{padding:30px 0 42px;border-top:1px solid var(--line);text-align:center;color:#77788f;font-size:12px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){nav{display:none;position:absolute;top:75px;left:0;right:0;padding:16px;border:1px solid var(--line);border-radius:18px;background:#141424;flex-direction:column;gap:15px}nav.open{display:flex}.menu-toggle{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr;text-align:center;gap:10px;padding-top:132px}.hero-copy{margin:auto}.hero-actions{justify-content:center}.visual{min-height:590px}.float-tag.one{right:1%}.float-tag.two{left:1%}.feature{grid-column:span 6}.showcase{grid-template-columns:1fr;gap:30px}.showcase-copy h2{text-align:center}.showcase-copy{text-align:center}.showcase-copy p{margin:auto}.checklist{max-width:390px;margin:25px auto}.steps{grid-template-columns:1fr}section{padding:68px 0}}
+@media(max-width:520px){.wrap{width:calc(100% - 28px)}.nav{height:60px;padding-left:13px}.brand-name{font-size:15px}.hero{padding-top:120px}.hero-copy{font-size:15px}.hero-actions .button{width:100%}.visual{min-height:535px}.phone{height:510px;width:290px}.orbital{width:350px;height:350px}.float-tag{font-size:9px;padding:8px 10px}.float-tag.one{top:10%}.float-tag.two{bottom:9%}.feature,.feature.wide{grid-column:span 12;min-height:190px}.cta{padding:55px 17px}h1{font-size:52px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs><linearGradient id="fl" gradientUnits="userSpaceOnUse" x1="3" y1="29" x2="29" y2="3"><stop stop-color="#3B82F6"/><stop offset=".55" stop-color="#9B72F2"/><stop offset="1" stop-color="#F0708A"/></linearGradient></defs>
-  <symbol id="apex" viewBox="0 0 32 32"><path fill="url(#fl)" d="M12 7C12 14 16 18 23 18C16 18 12 22 12 29C12 22 8 18 1 18C8 18 12 14 12 7ZM24 1.5C24 5.8 26.2 8 30.5 8C26.2 8 24 10.2 24 14.5C24 10.2 21.8 8 17.5 8C21.8 8 24 5.8 24 1.5ZM25 19.5C25 22.5 26.5 24 29.5 24C26.5 24 25 25.5 25 28.5C25 25.5 23.5 24 20.5 24C23.5 24 25 22.5 25 19.5Z"/></symbol>
-</svg>
-
-<header><div class="wrap nav">
-  <a class="brand" href="#"><svg><use href="#apex"/></svg>Апекс ИИ</a>
-  <nav aria-label="Навигация"><a href="#features">Возможности</a><a href="#how">Как это работает</a><a href="#faq">Вопросы</a></nav>
-  <a class="btn" href="#download">Скоро</a>
-</div></header>
-
-<main class="wrap">
-  <div class="hero">
-    <div class="glow"></div>
-    <div>
-      <span class="pill"><i></i>Скоро в RuStore</span>
-      <h1>Спроси. Пойми. <span>Создай.</span></h1>
-      <p class="lead">Апекс ИИ — помощник для вопросов, учёбы, математики, кода и новых идей. Всё в одном спокойном и удобном чате.</p>
-      <div class="actions"><a class="btn" href="#features">Что он умеет</a><a class="btn ghost" href="#faq">Частые вопросы</a></div>
-    </div>
-    <div class="phone" aria-label="Пример диалога">
-      <div class="bar"><svg><use href="#apex"/></svg>Апекс ИИ</div>
-      <div class="chat"><div class="me" id="q">Объясни, что такое проценты</div><div class="ai" id="a">Процент — это одна сотая часть числа. Например, 20% от 500 равно 100.</div></div>
-      <div class="field">Спросите Апекс ИИ<b>↑</b></div>
-    </div>
-  </div>
-
-  <section id="features">
-    <h2 class="rv">Один помощник, <span>много задач</span></h2>
-    <p class="sub rv">Напиши обычными словами, что нужно сделать.</p>
-    <div class="bento">
-      <article class="card big rv"><div class="ico">✦</div><h3>Умное общение</h3><p>Обсуждай идеи, задавай вопросы и уточняй ответы прямо в диалоге.</p></article>
-      <article class="card big rv"><div class="ico">∑</div><h3>Математика и учёба</h3><p>Разбирай примеры и сложные темы по шагам, простыми словами.</p></article>
-      <article class="card rv"><div class="ico">&lt;/&gt;</div><h3>Код</h3><p>Ищи ошибки и разбирайся, как работает программа.</p></article>
-      <article class="card rv"><div class="ico">¶</div><h3>Тексты</h3><p>Письма, планы, перевод и редактура в нужном тоне.</p></article>
-      <article class="card rv"><div class="ico">◐</div><h3>Под тебя</h3><p>Темы оформления, шрифты и свои инструкции для ответов.</p></article>
-    </div>
-  </section>
-
-  <section id="how">
-    <h2 class="rv">Три шага <span>до ответа</span></h2>
-    <p class="sub rv">Без сложных настроек.</p>
-    <div class="steps">
-      <div class="step rv"><h3>Войди</h3><p>Зарегистрируйся по почте и подтверди её кодом из письма.</p></div>
-      <div class="step rv"><h3>Спроси</h3><p>Напиши вопрос или прикрепи фото либо документ.</p></div>
-      <div class="step rv"><h3>Уточни</h3><p>Попроси объяснить проще, подробнее или по шагам.</p></div>
-    </div>
-  </section>
-
-  <section id="faq">
-    <h2 class="rv">Что важно знать</h2>
-    <div class="faq">
-      <details class="rv"><summary>Где скачать приложение?</summary><p>После публикации в RuStore здесь появится прямая кнопка загрузки.</p></details>
-      <details class="rv"><summary>Оно уже доступно?</summary><p>Публичной ссылки на карточку RuStore пока нет.</p></details>
-      <details class="rv"><summary>Может ли ИИ ошибаться?</summary><p>Да. Апекс ИИ развивается, поэтому важную информацию стоит проверять.</p></details>
-    </div>
-  </section>
-
-  <section id="download">
-    <div class="cta rv">
-      <svg><use href="#apex"/></svg>
-      <h2>Апекс ИИ <span>уже близко</span></h2>
-      <p class="sub">Ссылка появится после официальной публикации приложения.</p>
-      <span class="btn off">Скоро в RuStore</span>
-    </div>
-  </section>
-</main>
-
-<footer><div class="wrap">© 2026–2027 · Апекс ИИ<br>Экспериментальный ИИ может ошибаться. Проверяй важные ответы.</div></footer>
-
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="apexGradient" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#6c8cff"/><stop offset=".55" stop-color="#a77bff"/><stop offset="1" stop-color="#ff7fba"/></linearGradient></defs><symbol id="apex-mark" viewBox="0 0 48 48"><circle cx="11" cy="25" r="7" fill="#6c8cff"/><circle cx="24" cy="13" r="7" fill="#a77bff"/><circle cx="37" cy="25" r="7" fill="#ff7fba"/></symbol></svg>
+<header><div class="wrap nav"><a class="brand" href="#top"><svg><use href="#apex-mark"/></svg><span class="brand-name">Апекс ИИ<small>ТВОЙ УМНЫЙ ПОМОЩНИК</small></span></a><nav id="nav" aria-label="Навигация"><a href="#features">Возможности</a><a href="#inside">Интерфейс</a><a href="#how">Как начать</a><a href="#faq">Вопросы</a></nav><div class="nav-right"><a class="nav-cta" href="#download">Скоро в RuStore ↗</a><button class="menu-toggle" id="toggle" aria-label="Открыть меню" aria-expanded="false">☰</button></div></div></header>
+<main class="wrap" id="top">
+<section class="hero">
+<div><span class="eyebrow"><i class="live-dot"></i> Новый взгляд на ИИ-помощника</span><h1>Идеи становятся <em>ближе.</em></h1><p class="hero-copy">Апекс ИИ помогает разбираться в сложном, находить идеи, учиться и создавать. Просто напиши — и начни диалог.</p><div class="hero-actions"><a class="button" href="#features">Открыть возможности <span>↗</span></a><a class="button secondary" href="#inside">Посмотреть интерфейс</a></div><p class="tiny-note">Экспериментальный проект · ИИ может ошибаться</p></div>
+<div class="visual"><div class="orbital"></div><div class="float-tag one">✦ Умные ответы</div><div class="float-tag two">∑ Математика и идеи</div><div class="phone"><div class="screen"><div class="screen-top"><div class="mini-brand"><svg><use href="#apex-mark"/></svg> Апекс ИИ</div><div class="dots" aria-label="Три анимированных огонька"><i></i><i></i><i></i></div></div><div class="chat-head"><strong>Привет! 👋</strong><span>Чем займёмся сегодня?</span></div><div class="bubble user">Помоги придумать идею для проекта</div><div class="bubble bot" id="answer">Конечно! Давай найдём что-то интересное. Расскажи, что тебе нравится создавать.</div><div class="typing"><i></i><i></i><i></i> Апекс печатает ответ</div><div class="app-menu"><p class="menu-title">Быстрый доступ</p><div class="menu-items"><div class="menu-item active"><b>✧</b> Новый чат</div><div class="menu-item"><b>◉</b> Изображения</div><div class="menu-item"><b>∑</b> Математика</div><div class="menu-item"><b>⚙</b> Настройки</div></div></div></div><div class="phone-caption">Демонстрация интерфейса</div></div></div>
+</section>
+<section id="features"><div class="section-kicker reveal">Возможности</div><h2 class="reveal">Один чат. <span>Много открытий.</span></h2><p class="section-sub reveal">Помощник для повседневных задач, обучения и творчества — без сложных команд.</p><div class="features">
+<article class="feature wide reveal"><div class="feature-icon">✧</div><h3>Живой диалог</h3><p>Обсуждай идеи, задавай дополнительные вопросы и постепенно приходи к нужному результату.</p></article>
+<article class="feature wide reveal"><div class="feature-icon">∑</div><h3>Математика и учёба</h3><p>Разбирай примеры, изучай новые темы и получай объяснения понятными словами.</p></article>
+<article class="feature reveal"><div class="feature-icon">▧</div><h3>Работа с изображениями</h3><p>Создавай визуальные идеи и работай с изображениями.</p></article>
+<article class="feature reveal"><div class="feature-icon">⌘</div><h3>Код и технологии</h3><p>Разбирайся в программах и находи ошибки.</p></article>
+<article class="feature reveal"><div class="feature-icon">Aa</div><h3>Тексты и идеи</h3><p>Планы, письма, формулировки и творческие задумки.</p></article>
+</div></section>
+<section id="inside" class="showcase"><div class="showcase-copy reveal"><div class="section-kicker">Внутри приложения</div><h2>Всё нужное — <span>под рукой.</span></h2><p>Чистый чат, быстрые действия и настройки в одном месте. Три фирменных огонька Апекс ИИ оживают, пока помощник думает.</p><div class="checklist"><div class="check"><i>✓</i> Удобная навигация и меню</div><div class="check"><i>✓</i> Переключение между задачами</div><div class="check"><i>✓</i> Настройки оформления</div><div class="check"><i>✓</i> Анимация трёх огоньков</div></div></div><div class="demo-panel reveal"><div class="demo-panel-top"><strong>Меню Апекс ИИ</strong><span>Пример оформления</span></div><div class="demo-row"><div class="demo-icon">✧</div><div><b>Новый диалог</b><small>Начать общение с помощником</small></div></div><div class="demo-row"><div class="demo-icon">▧</div><div><b>Создание изображений</b><small>Воплоти идею в картинку</small></div></div><div class="demo-row"><div class="demo-icon">∑</div><div><b>Помощь с учёбой</b><small>Математика и объяснения</small></div></div><div class="demo-row"><div class="demo-icon">⚙</div><div><b>Настройки</b><small>Персонализация приложения</small></div></div></div></section>
+<section id="how"><div class="section-kicker reveal">Просто начать</div><h2 class="reveal">Три шага <span>к ответу.</span></h2><p class="section-sub reveal">Когда приложение станет доступно, начать будет просто.</p><div class="steps"><article class="step reveal"><div class="step-num">ШАГ 01</div><h3>Создай аккаунт</h3><p>Зарегистрируйся по электронной почте и подтверди её.</p></article><article class="step reveal"><div class="step-num">ШАГ 02</div><h3>Задай вопрос</h3><p>Напиши, что хочешь узнать, решить или придумать.</p></article><article class="step reveal"><div class="step-num">ШАГ 03</div><h3>Продолжи диалог</h3><p>Уточняй запрос и вместе с помощником развивай идею.</p></article></div></section>
+<section id="faq"><div class="section-kicker reveal">Вопросы и ответы</div><h2 class="reveal">Перед стартом</h2><div class="faq"><details class="reveal"><summary>Где скачать приложение?</summary><p>После официальной публикации в RuStore здесь появится прямая ссылка на страницу приложения.</p></details><details class="reveal"><summary>Апекс ИИ уже доступен?</summary><p>Публичная ссылка на карточку приложения пока не добавлена. Следи за обновлениями на этой странице.</p></details><details class="reveal"><summary>Может ли ИИ ошибаться?</summary><p>Да. Апекс ИИ — экспериментальный проект, поэтому важную информацию нужно перепроверять.</p></details></div></section>
+<section id="download"><div class="cta reveal"><div class="dots" aria-label="Три фирменных огонька"><i></i><i></i><i></i></div><h2>Скоро увидимся <span>в Апекс ИИ.</span></h2><p>Официальная ссылка на загрузку появится здесь после публикации приложения.</p><span class="soon">Скоро в RuStore</span></div></section>
+</main><footer><div class="wrap">© 2026–2027 · Апекс ИИ<br>Экспериментальный ИИ может ошибаться. Проверяй важные ответы.</div></footer>
 <script>
-(function(){
-  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.querySelectorAll('.card').forEach(function(c){
-    c.addEventListener('pointermove', function(e){
-      var r = c.getBoundingClientRect();
-      c.style.setProperty('--x', e.clientX - r.left + 'px');
-      c.style.setProperty('--y', e.clientY - r.top + 'px');
-    });
-  });
-  if(calm) return;
-  if('IntersectionObserver' in window){
-    var io = new IntersectionObserver(function(list){
-      list.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } });
-    }, {threshold:.12});
-    document.documentElement.classList.add('js');
-    document.querySelectorAll('.rv').forEach(function(n){ io.observe(n); });
-  }
-  var demo = [
-    ['Объясни, что такое проценты','Процент — это одна сотая часть числа. Например, 20% от 500 равно 100.'],
-    ['Составь план на вечер','18:00 — прогулка\n19:00 — учёба\n21:00 — фильм и отдых'],
-    ['Придумай название для проекта','Вот три варианта: «Вершина», «Искра» и «Орбита».']
-  ];
-  var q = document.getElementById('q'), a = document.getElementById('a'), n = 0;
-  function play(){
-    var d = demo[n++ % demo.length], i = 0;
-    q.textContent = d[0]; a.textContent = '…';
-    setTimeout(function type(){
-      a.textContent = d[1].slice(0, ++i);
-      if(i < d[1].length) setTimeout(type, 28); else setTimeout(play, 3200);
-    }, 800);
-  }
-  play();
-})();
+(function(){var toggle=document.getElementById('toggle'),nav=document.getElementById('nav');toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'})});if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('.reveal').forEach(function(x){x.classList.add('show')});return}if('IntersectionObserver'in window){var io=new IntersectionObserver(function(items){items.forEach(function(item){if(item.isIntersecting){item.target.classList.add('show');io.unobserve(item.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(x){io.observe(x)})}var answers=['Конечно! Давай найдём что-то интересное. Расскажи, что тебе нравится создавать.','Есть несколько вариантов! Можем придумать игру, полезный сервис или необычный сайт.','Давай разложим идею на простые шаги и выберем, с чего начать.'];var el=document.getElementById('answer'),i=0;setInterval(function(){i=(i+1)%answers.length;el.textContent=answers[i]},5200)})();
 </script>
-</body>
-</html>
+</body></html>
