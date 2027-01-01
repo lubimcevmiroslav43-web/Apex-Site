@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs><radialGradient id="g"><stop stop-color="#c5d5ff"/><stop offset="1" stop-color="#7699ff"/></radialGradient><filter id="b"><feGaussianBlur stdDeviation="3" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-  <rect width="64" height="64" rx="19" fill="#0d1528"/>
-  <g filter="url(#b)" fill="url(#g)"><circle cx="18" cy="33" r="5.2"/><circle cx="32" cy="33" r="5.2"/><circle cx="46" cy="33" r="5.2"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><linearGradient id="fl" gradientUnits="userSpaceOnUse" x1="3" y1="29" x2="29" y2="3"><stop stop-color="#3B82F6"/><stop offset=".55" stop-color="#9B72F2"/><stop offset="1" stop-color="#F0708A"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#08080a"/><path transform="translate(3.2 3.2) scale(.8)" fill="url(#fl)" d="M12 7C12 14 16 18 23 18C16 18 12 22 12 29C12 22 8 18 1 18C8 18 12 14 12 7ZM24 1.5C24 5.8 26.2 8 30.5 8C26.2 8 24 10.2 24 14.5C24 10.2 21.8 8 17.5 8C21.8 8 24 5.8 24 1.5ZM25 19.5C25 22.5 26.5 24 29.5 24C26.5 24 25 25.5 25 28.5C25 25.5 23.5 24 20.5 24C23.5 24 25 22.5 25 19.5Z"/></svg>
