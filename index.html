@@ -40,6 +40,41 @@ footer{padding:30px 0 42px;border-top:1px solid var(--line);text-align:center;co
 @media(max-width:850px){nav{display:none;position:absolute;top:75px;left:0;right:0;padding:16px;border:1px solid var(--line);border-radius:18px;background:#141424;flex-direction:column;gap:15px}nav.open{display:flex}.menu-toggle{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr;text-align:center;gap:10px;padding-top:132px}.hero-copy{margin:auto}.hero-actions{justify-content:center}.visual{min-height:590px}.float-tag.one{right:1%}.float-tag.two{left:1%}.feature{grid-column:span 6}.showcase{grid-template-columns:1fr;gap:30px}.showcase-copy h2{text-align:center}.showcase-copy{text-align:center}.showcase-copy p{margin:auto}.checklist{max-width:390px;margin:25px auto}.steps{grid-template-columns:1fr}section{padding:68px 0}}
 @media(max-width:520px){.wrap{width:calc(100% - 28px)}.nav{height:60px;padding-left:13px}.brand-name{font-size:15px}.hero{padding-top:120px}.hero-copy{font-size:15px}.hero-actions .button{width:100%}.visual{min-height:535px}.phone{height:510px;width:290px}.orbital{width:350px;height:350px}.float-tag{font-size:9px;padding:8px 10px}.float-tag.one{top:10%}.float-tag.two{bottom:9%}.feature,.feature.wide{grid-column:span 12;min-height:190px}.cta{padding:55px 17px}h1{font-size:52px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Apex 2027: живое интерактивное демо */
+.dots{gap:5px;perspective:90px}
+.dots i{will-change:transform,filter;animation-duration:1.55s;filter:drop-shadow(0 0 7px currentColor)}
+.dots i:nth-child(1){animation-name:apex-run-a}
+.dots i:nth-child(2){animation-name:apex-run-b;animation-delay:-.48s}
+.dots i:nth-child(3){animation-name:apex-run-c;animation-delay:-.96s}
+@keyframes apex-run-a{0%,100%{transform:translate(0,0) scale(.82) rotate(-8deg)}25%{transform:translate(5px,-9px) scale(1.12) rotate(12deg)}50%{transform:translate(12px,1px) scale(1.28) rotate(22deg)}75%{transform:translate(4px,8px) scale(.95) rotate(-7deg)}}
+@keyframes apex-run-b{0%,100%{transform:translate(0,0) scale(.9)}25%{transform:translate(-5px,-7px) scale(1.22)}50%{transform:translate(-12px,2px) scale(.82)}75%{transform:translate(-3px,8px) scale(1.1)}}
+@keyframes apex-run-c{0%,100%{transform:translate(0,0) scale(.82)}25%{transform:translate(0,8px) scale(1.16)}50%{transform:translate(-7px,-8px) scale(1.25)}75%{transform:translate(8px,-3px) scale(.9)}}
+.phone{transform:rotate(-2deg);box-shadow:0 48px 125px #000b,0 0 100px #9b7aff2b,0 0 0 1px #ffffff12}
+.phone.party .dots i{animation-duration:.72s;filter:drop-shadow(0 0 12px currentColor)}
+.screen{background:linear-gradient(160deg,#111322,#090b15)}
+.menu-item{width:100%;cursor:pointer;text-align:left;font:inherit;transition:background .22s,border-color .22s,transform .22s}
+.menu-item:active{transform:scale(.97)}
+.mini-compose{display:flex;align-items:center;gap:7px;margin-top:12px;padding:7px 7px 7px 12px;border:1px solid #ffffff15;background:#ffffff09;border-radius:16px}
+.mini-compose input{min-width:0;flex:1;border:0;outline:0;background:transparent;color:#f5f5ff;font:500 10px/1.3 inherit}
+.mini-compose input::placeholder{color:#777990}
+.mini-compose button{width:28px;height:28px;border:0;border-radius:50%;background:linear-gradient(135deg,#7895ff,#a77bff);color:#fff;font-size:13px;font-weight:800}
+.mini-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:9px;padding:5px;border:1px solid #ffffff12;background:#ffffff06;border-radius:15px}
+.mini-tab{border:0;border-radius:11px;background:transparent;color:#777990;padding:6px 3px;font-size:9px;display:grid;justify-items:center;gap:2px;cursor:pointer}
+.mini-tab b{font-size:13px;font-weight:700}
+.mini-tab.active{background:#a98cff19;color:#d4c7ff;box-shadow:inset 0 0 0 1px #a98cff2b}
+.mini-party{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;margin-top:7px;padding:6px 9px;border:1px solid #a98cff28;border-radius:12px;background:#a98cff0c;color:#cfc4ff;font-size:9px;font-weight:700;cursor:pointer}
+.mini-party:active{transform:scale(.98)}
+.phone-caption{z-index:3;bottom:8px;font-size:9px;letter-spacing:1px;color:#a6a6ba}
+.demo-footnote{font-size:11px;color:#85869e;text-align:center;margin:10px 0 0;line-height:1.45}
+.demo-panel{position:relative}
+.demo-panel:before{content:"";position:absolute;inset:-1px;border-radius:27px;padding:1px;background:linear-gradient(135deg,#8ba4ff55,#bd8cff22,#ff9bce44);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.feature,.step,.demo-panel{backdrop-filter:blur(16px)}
+.nav{box-shadow:0 12px 45px #0006,0 1px 0 #ffffff0a inset}
+.nav-cta,.button{background-size:180% 180%;background-position:0 50%;transition:transform .25s,filter .25s,background-position .45s}
+.nav-cta:hover,.button:hover{background-position:100% 50%}
+@media(max-width:520px){.mini-compose{margin-top:9px}.mini-tabs{margin-top:7px}.mini-party{margin-top:5px}.phone-caption{bottom:5px}}
+@media(prefers-reduced-motion:reduce){.dots i,.phone.party .dots i{animation:none!important}}
 </style>
 </head>
 <body>
@@ -47,8 +82,24 @@ footer{padding:30px 0 42px;border-top:1px solid var(--line);text-align:center;co
 <header><div class="wrap nav"><a class="brand" href="#top"><svg><use href="#apex-mark"/></svg><span class="brand-name">Апекс ИИ<small>ТВОЙ УМНЫЙ ПОМОЩНИК</small></span></a><nav id="nav" aria-label="Навигация"><a href="#features">Возможности</a><a href="#inside">Интерфейс</a><a href="#how">Как начать</a><a href="#faq">Вопросы</a></nav><div class="nav-right"><a class="nav-cta" href="#download">Скоро в RuStore ↗</a><button class="menu-toggle" id="toggle" aria-label="Открыть меню" aria-expanded="false">☰</button></div></div></header>
 <main class="wrap" id="top">
 <section class="hero">
-<div><span class="eyebrow"><i class="live-dot"></i> Новый взгляд на ИИ-помощника</span><h1>Идеи становятся <em>ближе.</em></h1><p class="hero-copy">Апекс ИИ помогает разбираться в сложном, находить идеи, учиться и создавать. Просто напиши — и начни диалог.</p><div class="hero-actions"><a class="button" href="#features">Открыть возможности <span>↗</span></a><a class="button secondary" href="#inside">Посмотреть интерфейс</a></div><p class="tiny-note">Экспериментальный проект · ИИ может ошибаться</p></div>
-<div class="visual"><div class="orbital"></div><div class="float-tag one">✦ Умные ответы</div><div class="float-tag two">∑ Математика и идеи</div><div class="phone"><div class="screen"><div class="screen-top"><div class="mini-brand"><svg><use href="#apex-mark"/></svg> Апекс ИИ</div><div class="dots" aria-label="Три анимированных огонька"><i></i><i></i><i></i></div></div><div class="chat-head"><strong>Привет! 👋</strong><span>Чем займёмся сегодня?</span></div><div class="bubble user">Помоги придумать идею для проекта</div><div class="bubble bot" id="answer">Конечно! Давай найдём что-то интересное. Расскажи, что тебе нравится создавать.</div><div class="typing"><i></i><i></i><i></i> Апекс печатает ответ</div><div class="app-menu"><p class="menu-title">Быстрый доступ</p><div class="menu-items"><div class="menu-item active"><b>✧</b> Новый чат</div><div class="menu-item"><b>◉</b> Изображения</div><div class="menu-item"><b>∑</b> Математика</div><div class="menu-item"><b>⚙</b> Настройки</div></div></div></div><div class="phone-caption">Демонстрация интерфейса</div></div></div>
+<div><span class="eyebrow"><i class="live-dot"></i> Новый взгляд на ИИ-помощника</span><h1>Идеи становятся <em>ближе.</em></h1><p class="hero-copy">Апекс ИИ помогает разбираться в сложном, находить идеи, учиться и создавать. Просто напиши — и начни диалог.</p><div class="hero-actions"><a class="button" href="#features">Открыть возможности <span>↗</span></a><a class="button secondary" href="#inside">Посмотреть интерфейс</a></div><p class="tiny-note">Экспериментальный проект · ИИ может ошибаться<br>Демо сайта работает локально и не отправляет сообщения в приложение.</p></div>
+<div class="visual"><div class="orbital"></div><div class="float-tag one">✦ Умные ответы</div><div class="float-tag two">∑ Математика и идеи</div><div class="phone"><div class="screen"><div class="screen-top"><div class="mini-brand"><svg><use href="#apex-mark"/></svg> Апекс ИИ</div><div class="dots" aria-label="Три анимированных огонька"><i></i><i></i><i></i></div></div><div class="chat-head"><strong>Привет! 👋</strong><span>Чем займёмся сегодня?</span></div><div class="bubble user" id="demoUser">Помоги придумать идею для проекта</div><div class="bubble bot" id="answer">Конечно! Давай найдём что-то интересное. Расскажи, что тебе нравится создавать.</div><div class="typing"><i></i><i></i><i></i> Апекс печатает ответ</div><div class="app-menu"><p class="menu-title">Быстрый доступ</p><div class="menu-items">
+<button class="menu-item active" type="button" data-demo-mode="chat"><b>✧</b><span>Новый чат</span></button>
+<button class="menu-item" type="button" data-demo-mode="image"><b>◉</b><span>Изображения</span></button>
+<button class="menu-item" type="button" data-demo-mode="math"><b>∑</b><span>Математика</span></button>
+<button class="menu-item" type="button" data-demo-mode="settings"><b>⚙</b><span>Настройки</span></button>
+</div></div>
+<form class="mini-compose" id="demoForm" aria-label="Попробовать демонстрационный чат">
+<input id="demoInput" maxlength="180" autocomplete="off" placeholder="Напиши свой вопрос…" aria-label="Твой вопрос">
+<button type="submit" aria-label="Отправить">➜</button>
+</form>
+<div class="mini-tabs" role="group" aria-label="Вкладки демонстрации">
+<button class="mini-tab active" type="button" data-demo-tab="chat"><b>✧</b>Чат</button>
+<button class="mini-tab" type="button" data-demo-tab="history"><b>◷</b>История</button>
+<button class="mini-tab" type="button" data-demo-tab="profile"><b>◉</b>Профиль</button>
+</div>
+<button class="mini-party" type="button" id="partyMode">✦ Зажечь три огонька</button>
+</div><div class="phone-caption">Интерактивная демонстрация</div></div></div>
 </section>
 <section id="features"><div class="section-kicker reveal">Возможности</div><h2 class="reveal">Один чат. <span>Много открытий.</span></h2><p class="section-sub reveal">Помощник для повседневных задач, обучения и творчества — без сложных команд.</p><div class="features">
 <article class="feature wide reveal"><div class="feature-icon">✧</div><h3>Живой диалог</h3><p>Обсуждай идеи, задавай дополнительные вопросы и постепенно приходи к нужному результату.</p></article>
@@ -63,6 +114,62 @@ footer{padding:30px 0 42px;border-top:1px solid var(--line);text-align:center;co
 <section id="download"><div class="cta reveal"><div class="dots" aria-label="Три фирменных огонька"><i></i><i></i><i></i></div><h2>Скоро увидимся <span>в Апекс ИИ.</span></h2><p>Официальная ссылка на загрузку появится здесь после публикации приложения.</p><span class="soon">Скоро в RuStore</span></div></section>
 </main><footer><div class="wrap">© 2026–2027 · Апекс ИИ<br>Экспериментальный ИИ может ошибаться. Проверяй важные ответы.</div></footer>
 <script>
-(function(){var toggle=document.getElementById('toggle'),nav=document.getElementById('nav');toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'})});if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('.reveal').forEach(function(x){x.classList.add('show')});return}if('IntersectionObserver'in window){var io=new IntersectionObserver(function(items){items.forEach(function(item){if(item.isIntersecting){item.target.classList.add('show');io.unobserve(item.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(x){io.observe(x)})}var answers=['Конечно! Давай найдём что-то интересное. Расскажи, что тебе нравится создавать.','Есть несколько вариантов! Можем придумать игру, полезный сервис или необычный сайт.','Давай разложим идею на простые шаги и выберем, с чего начать.'];var el=document.getElementById('answer'),i=0;setInterval(function(){i=(i+1)%answers.length;el.textContent=answers[i]},5200)})();
+(function(){var toggle=document.getElementById('toggle'),nav=document.getElementById('nav');toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'})});if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('.reveal').forEach(function(x){x.classList.add('show')});return}if('IntersectionObserver'in window){var io=new IntersectionObserver(function(items){items.forEach(function(item){if(item.isIntersecting){item.target.classList.add('show');io.unobserve(item.target)}})},{threshold:.12});document.querySelectorAll('.reveal').forEach(function(x){io.observe(x)})}var answers=['Конечно! Давай найдём что-то интересное. Расскажи, что тебе нравится создавать.','Есть несколько вариантов! Можем придумать игру, полезный сервис или необычный сайт.','Давай разложим идею на простые шаги и выберем, с чего начать.'];var el=document.getElementById('answer'),i=0;setInterval(function(){i=(i+1)%answers.length;el.textContent=answers[i]},5200)
+var demoForm=document.getElementById('demoForm');
+var demoInput=document.getElementById('demoInput');
+var demoUser=document.getElementById('demoUser');
+var demoAnswer=document.getElementById('answer');
+var demoChatHead=document.querySelector('.chat-head strong');
+var demoChatSub=document.querySelector('.chat-head span');
+var phone=document.querySelector('.phone');
+var partyButton=document.getElementById('partyMode');
+var modeReplies={
+ chat:'Я помогу разобраться! Напиши вопрос внизу — это локальный пример интерфейса, а не подключённый ИИ.',
+ image:'Раздел изображений в настоящем приложении предназначен для работы с визуальными идеями. Здесь показан только макет раздела.',
+ math:'Математика начинается с понятного объяснения. Например: 24 × 3 = 72. Это демонстрационный ответ, не вычисление внешней моделью.',
+ settings:'В настройках приложения можно оформить пространство под себя. Это демонстрационный экран сайта.'
+};
+document.querySelectorAll('[data-demo-mode]').forEach(function(btn){
+ btn.addEventListener('click',function(){
+  document.querySelectorAll('[data-demo-mode]').forEach(function(x){x.classList.remove('active')});
+  btn.classList.add('active');
+  demoAnswer.textContent=modeReplies[btn.getAttribute('data-demo-mode')]||modeReplies.chat;
+ });
+});
+demoForm.addEventListener('submit',function(e){
+ e.preventDefault();
+ var q=demoInput.value.trim();
+ if(!q){demoInput.focus();return}
+ demoUser.textContent=q;
+ demoAnswer.textContent='Думаю над ответом…';
+ demoInput.value='';
+ window.setTimeout(function(){
+  var response;
+  if(/матем|реши|посчитай|сколько|пример|\d/.test(q.toLowerCase())){
+   response='Давай разберём это спокойно, по шагам. Сначала выделим условие, затем выберем способ решения и проверим результат. Это пример ответа в демо.';
+  }else if(/иде|придум|проект|игр|сайт/.test(q.toLowerCase())){
+   response='Классная тема! Начни с маленькой версии идеи: определи главную задачу, добавь одну необычную функцию и покажи результат нескольким людям. Это локальная демонстрация.';
+  }else{
+   response='Понял вопрос. В настоящем приложении здесь появился бы ответ помощника. На сайте чат работает в демонстрационном режиме и не подключён к ИИ.';
+  }
+  demoAnswer.textContent=response;
+ },650);
+});
+document.querySelectorAll('[data-demo-tab]').forEach(function(btn){
+ btn.addEventListener('click',function(){
+  document.querySelectorAll('[data-demo-tab]').forEach(function(x){x.classList.remove('active')});
+  btn.classList.add('active');
+  var tab=btn.getAttribute('data-demo-tab');
+  var labels={chat:['Привет! 👋','Чем займёмся сегодня?'],history:['История чатов','Здесь будут прошлые диалоги'],profile:['Твой профиль','Настройки аккаунта и оформления']};
+  demoChatHead.textContent=labels[tab][0];
+  demoChatSub.textContent=labels[tab][1];
+  demoAnswer.textContent=tab==='history'?'Это пример вкладки истории — настоящие переписки здесь не загружаются.':tab==='profile'?'Это макет профиля. Вход и настройки аккаунта на сайте не подключены.':modeReplies.chat;
+ });
+});
+partyButton.addEventListener('click',function(){
+ var enabled=phone.classList.toggle('party');
+ partyButton.textContent=enabled?'✦ Огоньки танцуют!':'✦ Зажечь три огонька';
+});
+})();
 </script>
 </body></html>
