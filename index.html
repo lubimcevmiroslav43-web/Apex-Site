@@ -1,205 +1,101 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080c18">
-  <meta name="description" content="Апекс ИИ — универсальный ИИ-помощник для идей, учёбы, математики и повседневных задач. Официальная страница проекта.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://lubimcevmiroslav43-web.github.io/Apex-Site/">
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="Апекс ИИ — идеи становятся ближе">
-  <meta property="og:description" content="Твой ИИ-помощник для вопросов, учёбы, идей и творчества.">
-  <meta property="og:url" content="https://lubimcevmiroslav43-web.github.io/Apex-Site/">
-  <meta name="twitter:card" content="summary">
-  <title>Апекс ИИ — твой ИИ-помощник</title>
-  <style>
-    :root{color-scheme:dark;--bg:#080c18;--panel:#10182b;--panel2:#141f36;--text:#f4f6ff;--muted:#a5b0c9;--line:rgba(196,210,255,.13);--blue:#8eabff;--blue2:#b8caff;--mint:#a2f1d0}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:90px}
-    body{margin:0;background:radial-gradient(ellipse at 78% -8%,rgba(72,103,190,.25),transparent 37%),radial-gradient(ellipse at 3% 35%,rgba(66,92,158,.13),transparent 30%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
-    a{color:inherit;text-decoration:none}
-    button,a{-webkit-tap-highlight-color:transparent}
-    .wrap{width:min(1120px,calc(100% - 44px));margin-inline:auto}
-    .topbar{position:sticky;top:0;z-index:10;background:rgba(8,12,24,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-    .nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:25px}
-    .brand{display:inline-flex;align-items:center;gap:12px;font-weight:760;letter-spacing:.1px}
-    .brand-name{font-size:17px}
-    .lights{display:inline-flex;align-items:center;gap:4px}
-    .light{width:8px;height:8px;border-radius:50%;background:#a9c2ff;box-shadow:0 0 9px #8eaaff,0 0 19px #7597ff80;animation:glow 2.4s ease-in-out infinite}
-    .light:nth-child(2){animation-delay:.22s;background:#c4d2ff}
-    .light:nth-child(3){animation-delay:.44s;background:#9cafff}
-    @keyframes glow{0%,100%{transform:translateY(0) scale(.9);opacity:.72}50%{transform:translateY(-3px) scale(1.2);opacity:1}}
-    .links{display:flex;gap:28px;color:var(--muted);font-size:14px}
-    .links a:hover{color:var(--text)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 20px;border-radius:14px;background:linear-gradient(135deg,#dce6ff,#9db7ff);color:#10182d;font-weight:760;box-shadow:0 8px 26px #7899ff24;transition:transform .2s,box-shadow .2s}
-    .btn:hover{transform:translateY(-2px);box-shadow:0 12px 32px #7899ff3a}
-    .btn.ghost{background:rgba(255,255,255,.035);border:1px solid var(--line);color:var(--text);box-shadow:none}
-    .btn.disabled{opacity:.68;cursor:default;pointer-events:none}
-    .hero{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:60px;padding:92px 0 82px;min-height:610px}
-    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue2);font-size:12px;font-weight:760;letter-spacing:1.8px;text-transform:uppercase}
-    .eyebrow:before{content:"";width:20px;height:1px;background:var(--blue)}
-    h1{font-size:clamp(43px,6.1vw,76px);line-height:1.03;letter-spacing:-3.7px;margin:20px 0 22px;font-weight:780}
-    h1 span{background:linear-gradient(100deg,#d2ddff 5%,#8caaff 55%,#c3d0ff 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .lead{max-width:570px;color:var(--muted);font-size:18px;line-height:1.75;margin:0}
-    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-    .hint{font-size:12px;color:#8794b1;margin-top:17px}
-    .device-area{position:relative;display:grid;place-items:center;min-height:440px}
-    .aura{position:absolute;width:370px;height:370px;border-radius:50%;background:#688cff20;filter:blur(70px);animation:breathe 5s ease-in-out infinite}
-    @keyframes breathe{50%{transform:scale(1.13);opacity:.72}}
-    .phone{position:relative;width:min(330px,90%);padding:11px;border:1px solid #d5e0ff35;border-radius:36px;background:linear-gradient(145deg,#293b60,#10192d 55%,#0b1120);box-shadow:0 35px 100px #0009,0 0 50px #819fff18;transform:rotate(2deg)}
-    .phone-inner{border-radius:27px;background:linear-gradient(180deg,#0f182b,#0b1221);padding:18px 15px 16px;min-height:405px;border:1px solid #ffffff0d}
-    .phone-top{display:flex;align-items:center;gap:9px;padding:1px 3px 19px;border-bottom:1px solid var(--line)}
-    .phone-brand{font-weight:730;font-size:13px}
-    .phone-status{margin-left:auto;font-size:10px;color:#91a1c3}
-    .hello{padding:21px 3px 12px}
-    .hello strong{display:block;font-size:19px;letter-spacing:-.4px}
-    .hello small{color:#93a1bd;font-size:11px}
-    .msg{max-width:93%;padding:11px 12px;border-radius:15px;font-size:12px;line-height:1.55;margin:9px 0}
-    .msg.user{margin-left:auto;background:#273c68;color:#e9efff;border-bottom-right-radius:5px}
-    .msg.ai{background:#19243a;color:#d9e3fa;border:1px solid #ffffff0b;border-bottom-left-radius:5px}
-    .typing{display:flex;gap:4px;padding:8px 12px}
-    .typing i{width:5px;height:5px;border-radius:50%;background:#9db6ff;animation:dot 1s infinite alternate}
-    .typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
-    @keyframes dot{to{opacity:.25;transform:translateY(-3px)}}
-    .input-demo{margin-top:22px;border:1px solid #ffffff18;background:#111b30;border-radius:13px;padding:10px 12px;color:#8796b7;font-size:11px}
-    .phone-caption{position:absolute;bottom:2px;right:5px;color:#7786a6;font-size:10px;letter-spacing:.4px}
-    section{padding:78px 0}
-    .section-head{max-width:660px;margin-bottom:32px}
-    .kicker{color:var(--blue2);font-weight:760;font-size:11px;letter-spacing:1.8px;text-transform:uppercase}
-    h2{font-size:clamp(30px,4vw,43px);line-height:1.13;letter-spacing:-1.6px;margin:9px 0 12px}
-    .section-head p{color:var(--muted);margin:0}
-    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-    .feature{position:relative;overflow:hidden;padding:25px;border:1px solid var(--line);border-radius:21px;background:linear-gradient(145deg,rgba(20,31,54,.9),rgba(12,19,34,.9));min-height:215px}
-    .feature:after{content:"";position:absolute;width:120px;height:120px;right:-60px;top:-60px;border-radius:50%;background:#91aaff16;filter:blur(23px)}
-    .feature-icon{display:grid;place-items:center;width:43px;height:43px;border:1px solid #b1c6ff24;border-radius:14px;background:#a4bbff12;color:#c5d4ff;font-size:21px}
-    .feature h3{margin:17px 0 7px;font-size:18px}
-    .feature p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
-    .about{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px;align-items:center;border:1px solid var(--line);border-radius:26px;padding:36px;background:linear-gradient(120deg,#172644,#111a2d 66%,#101727)}
-    .about-mark{display:grid;place-items:center;min-height:190px;border-radius:20px;background:radial-gradient(circle,#7799ff20,transparent 65%),#0d1527}
-    .big-lights{gap:12px}.big-lights .light{width:17px;height:17px;box-shadow:0 0 14px #8eaaff,0 0 35px #7597ff80}
-    .about p{color:var(--muted);margin:0}
-    .faq{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-    .faq article{padding:22px;border:1px solid var(--line);border-radius:17px;background:#10182a}
-    .faq h3{font-size:16px;margin:0 0 7px}.faq p{font-size:14px;color:var(--muted);margin:0}
-    .download{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:34px;border:1px solid #8eabff35;border-radius:24px;background:radial-gradient(ellipse at 85% 50%,#7797ff22,transparent 48%),linear-gradient(120deg,#19294a,#111a2d)}
-    .download h2{margin:0 0 8px}.download p{color:var(--muted);margin:0}
-    .status{display:inline-flex;align-items:center;gap:8px;color:#c2d0ee;font-size:12px;margin-top:13px}
-    .status:before{content:"";width:7px;height:7px;border-radius:50%;background:#e8c77d;box-shadow:0 0 10px #e8c77d80}
-    footer{border-top:1px solid var(--line);padding:27px 0 32px;color:#8290ad;font-size:12px}
-    .footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-    .disclaimer{max-width:480px;text-align:right}
-    @media(max-width:820px){.hero{grid-template-columns:1fr;gap:15px;padding:68px 0 55px}.hero-copy{max-width:680px}.device-area{min-height:450px}.about{grid-template-columns:1fr;gap:20px}.about-mark{min-height:130px}.features{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){.wrap{width:calc(100% - 32px)}.nav{height:66px}.links{display:none}.brand-name{font-size:16px}.nav>.btn{min-height:41px;padding:0 14px;font-size:13px}.hero{padding-top:60px}h1{font-size:clamp(43px,12vw,61px);letter-spacing:-2.7px}.lead{font-size:16px}.device-area{min-height:430px}.phone{width:min(315px,88%)}section{padding:57px 0}.features,.faq{grid-template-columns:1fr}.feature{min-height:0}.download{align-items:flex-start;flex-direction:column;padding:27px}.disclaimer{text-align:left}.footer-row{align-items:flex-start;flex-direction:column}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08080a">
+<meta name="description" content="Апекс ИИ — универсальный ИИ-помощник для идей, учёбы, математики и повседневных задач. Официальная страница проекта.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://lubimcevmiroslav43-web.github.io/Apex-Site/">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Апекс ИИ — твой ИИ-помощник">
+<meta property="og:description" content="Твой ИИ-помощник для вопросов, учёбы, идей и творчества.">
+<meta property="og:url" content="https://lubimcevmiroslav43-web.github.io/Apex-Site/">
+<title>Апекс ИИ — твой ИИ-помощник</title>
+<style>
+:root{color-scheme:dark;--bg:#08080a;--card:#131316;--line:#25252b;--text:#f5f5f7;--muted:#9d9da8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1040px,calc(100% - 36px));margin:0 auto}
+header{position:sticky;top:0;z-index:5;background:rgba(8,8,10,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.logo{width:30px;height:30px;flex:none}
+nav{display:flex;gap:26px;font-size:14px;color:var(--muted)}
+.btn{display:inline-block;padding:13px 24px;border-radius:99px;background:var(--text);color:var(--bg);font-weight:700}
+.btn.ghost{background:none;color:var(--text);border:1px solid var(--line)}
+.hero{text-align:center;padding:96px 0 80px}
+.hero .logo{width:112px;height:112px;filter:drop-shadow(0 0 28px rgba(143,108,255,.55));animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+h1{font-size:clamp(46px,10vw,88px);line-height:1.04;letter-spacing:-.04em;margin:26px 0 16px}
+.lead{max-width:560px;margin:0 auto;color:var(--muted);font-size:18px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
+section{padding:52px 0}
+h2{font-size:clamp(28px,5vw,40px);line-height:1.15;letter-spacing:-.02em;margin:0 0 22px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.soon{text-align:center;padding:46px 22px}
+.soon p{color:var(--muted);margin:0 0 24px}
+.off{opacity:.65}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:640px){nav{display:none}.hero{padding:64px 0 48px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
-  <div class="topbar">
-    <header class="wrap nav">
-      <a class="brand" href="#" aria-label="Апекс ИИ — главная">
-        <span class="lights" aria-hidden="true"><i class="light"></i><i class="light"></i><i class="light"></i></span>
-        <span class="brand-name">Апекс ИИ</span>
-      </a>
-      <nav class="links" aria-label="Навигация">
-        <a href="#features">Возможности</a><a href="#about">О проекте</a><a href="#faq">Вопросы</a>
-      </nav>
-      <a class="btn ghost" href="#download">Загрузка <span aria-hidden="true">↗</span></a>
-    </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="fl" gradientUnits="userSpaceOnUse" x1="3" y1="29" x2="29" y2="3"><stop stop-color="#3B82F6"/><stop offset=".55" stop-color="#9B72F2"/><stop offset="1" stop-color="#F0708A"/></linearGradient></defs>
+  <symbol id="apex" viewBox="0 0 32 32"><path fill="url(#fl)" d="M12 7C12 14 16 18 23 18C16 18 12 22 12 29C12 22 8 18 1 18C8 18 12 14 12 7ZM24 1.5C24 5.800 26.200 8 30.500 8C26.200 8 24 10.200 24 14.500C24 10.200 21.800 8 17.500 8C21.800 8 24 5.800 24 1.500ZM25 19.500C25 22.500 26.500 24 29.500 24C26.500 24 25 25.500 25 28.500C25 25.500 23.500 24 20.500 24C23.500 24 25 22.500 25 19.500Z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><svg class="logo"><use href="#apex"/></svg>Апекс ИИ</a>
+    <nav aria-label="Навигация"><a href="#features">Возможности</a><a href="#faq">Вопросы</a><a href="#download">Загрузка</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <svg class="logo" aria-hidden="true"><use href="#apex"/></svg>
+    <h1>Апекс ИИ</h1>
+    <p class="lead">Помощник для вопросов, учёбы, математики, новых идей и творчества. Обсуждай задачи, разбирайся в сложном и находи свои решения.</p>
+    <div class="actions"><a class="btn" href="#download">Узнать о запуске</a><a class="btn ghost" href="#features">Возможности</a></div>
   </div>
 
-  <main>
-    <div class="wrap hero">
-      <div class="hero-copy">
-        <div class="eyebrow">Твой ИИ-помощник</div>
-        <h1>Идеи становятся <span>ближе.</span></h1>
-        <p class="lead">Апекс ИИ — помощник для вопросов, учёбы, математики, новых идей и творчества. Обсуждай задачи, разбирайся в сложном и находи свои решения.</p>
-        <div class="hero-actions">
-          <a class="btn" href="#download">Узнать о запуске <span aria-hidden="true">→</span></a>
-          <a class="btn ghost" href="#features">Возможности</a>
-        </div>
-        <p class="hint">Официальная информационная страница проекта «Апекс ИИ».</p>
-      </div>
-      <div class="device-area" aria-label="Иллюстрация диалога с ИИ-помощником">
-        <div class="aura"></div>
-        <div class="phone">
-          <div class="phone-inner">
-            <div class="phone-top">
-              <span class="lights" aria-hidden="true"><i class="light"></i><i class="light"></i><i class="light"></i></span>
-              <span class="phone-brand">Апекс ИИ</span>
-              <span class="phone-status">Новый диалог</span>
-            </div>
-            <div class="hello"><strong>Привет! 👋</strong><small>Чем займёмся сегодня?</small></div>
-            <div class="msg user">Помоги придумать идею для проекта.</div>
-            <div class="msg ai">Конечно! Давай начнём с цели и подберём несколько интересных направлений.</div>
-            <div class="msg user">А ещё объясни сложную тему простыми словами.</div>
-            <div class="typing" aria-label="ИИ печатает"><i></i><i></i><i></i></div>
-            <div class="input-demo">Напиши сообщение… <span style="float:right;color:#b9caff">➤</span></div>
-          </div>
-        </div>
-        <div class="phone-caption">ИЛЛЮСТРАЦИЯ ИНТЕРФЕЙСА</div>
-      </div>
+  <section id="features">
+    <h2>Один помощник, много задач</h2>
+    <div class="grid">
+      <article class="card"><h3>Умное общение</h3><p>Обсуждай идеи, задавай вопросы и получай объяснения в диалоге.</p></article>
+      <article class="card"><h3>Математика и учёба</h3><p>Разбирай примеры и сложные темы по шагам.</p></article>
+      <article class="card"><h3>Творчество и изображения</h3><p>Исследуй идеи и создавай визуальные материалы с помощью ИИ.</p></article>
     </div>
+  </section>
 
-    <section id="features">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="kicker">Возможности</div>
-          <h2>Один помощник. Много направлений.</h2>
-          <p>Апекс ИИ создаётся как удобное место, где можно задавать вопросы, учиться и превращать идеи в результат.</p>
-        </div>
-        <div class="features">
-          <article class="feature"><div class="feature-icon">✦</div><h3>Умное общение</h3><p>Обсуждай идеи, задавай вопросы и получай объяснения в диалоге.</p></article>
-          <article class="feature"><div class="feature-icon">∑</div><h3>Математика и учёба</h3><p>Разбирай примеры и сложные темы по шагам, а не только смотри на ответ.</p></article>
-          <article class="feature"><div class="feature-icon">✧</div><h3>Творчество и изображения</h3><p>Используй инструменты ИИ, чтобы исследовать идеи и создавать визуальные материалы.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="wrap about">
-        <div class="about-mark" aria-hidden="true"><span class="lights big-lights"><i class="light"></i><i class="light"></i><i class="light"></i></span></div>
-        <div>
-          <div class="kicker">Знакомься</div>
-          <h2>Апекс ИИ — твой помощник на каждый день.</h2>
-          <p>Проект развивается: интерфейс, инструменты и возможности постепенно становятся лучше. Следи за обновлениями на этой странице.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker">Вопросы</div><h2>Что важно знать</h2></div>
-        <div class="faq">
-          <article><h3>Где скачать приложение?</h3><p>После официальной публикации в RuStore здесь появится прямая кнопка перехода к загрузке.</p></article>
-          <article><h3>Приложение уже доступно?</h3><p>На момент обновления этой страницы публичная ссылка на карточку RuStore ещё не подтверждена.</p></article>
-          <article><h3>Может ли ИИ ошибаться?</h3><p>Да. Апекс ИИ — развивающийся проект, поэтому ответы могут быть неточными. Важную информацию стоит проверять.</p></article>
-          <article><h3>Это официальный сайт?</h3><p>Это информационная страница проекта «Апекс ИИ» с новостями о запуске и ссылкой на официальную загрузку после публикации.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="download">
-      <div class="wrap download">
-        <div>
-          <div class="kicker">Скоро</div>
-          <h2>Апекс ИИ появится в RuStore.</h2>
-          <p>Ссылка на скачивание станет доступна после официальной публикации приложения.</p>
-          <div class="status">Ожидается публикация</div>
-        </div>
-        <span class="btn disabled" aria-disabled="true">Скоро в RuStore</span>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap footer-row">
-      <a class="brand" href="#" aria-label="Апекс ИИ — наверх"><span class="lights" aria-hidden="true"><i class="light"></i><i class="light"></i><i class="light"></i></span><span class="brand-name">Апекс ИИ</span></a>
-      <span>© 2026–2027 · Проект «Апекс ИИ»</span>
-      <span class="disclaimer">Экспериментальный ИИ может ошибаться. Проверяй важные ответы.</span>
+  <section id="faq">
+    <h2>Что важно знать</h2>
+    <div class="grid">
+      <article class="card"><h3>Где скачать?</h3><p>После публикации в RuStore здесь появится прямая кнопка загрузки.</p></article>
+      <article class="card"><h3>Приложение уже доступно?</h3><p>Публичной ссылки на карточку RuStore пока нет.</p></article>
+      <article class="card"><h3>Может ли ИИ ошибаться?</h3><p>Да. Апекс ИИ развивается, поэтому важную информацию стоит проверять.</p></article>
     </div>
-  </footer>
+  </section>
+
+  <section id="download">
+    <div class="card soon">
+      <h2>Скоро в RuStore</h2>
+      <p>Ссылка станет доступна после официальной публикации приложения.</p>
+      <span class="btn off">Ожидается публикация</span>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026–2027 · Апекс ИИ<br>Экспериментальный ИИ может ошибаться. Проверяй важные ответы.</div></footer>
 </body>
 </html>
