@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#08080a">
+<meta name="theme-color" content="#050507">
 <meta name="description" content="Апекс ИИ — универсальный ИИ-помощник для идей, учёбы, математики и повседневных задач. Официальная страница проекта.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://lubimcevmiroslav43-web.github.io/Apex-Site/">
@@ -15,87 +15,191 @@
 <meta property="og:url" content="https://lubimcevmiroslav43-web.github.io/Apex-Site/">
 <title>Апекс ИИ — твой ИИ-помощник</title>
 <style>
-:root{color-scheme:dark;--bg:#08080a;--card:#131316;--line:#25252b;--text:#f5f5f7;--muted:#9d9da8}
+:root{color-scheme:dark;--bg:#050507;--card:#101014;--line:#23232a;--text:#f6f6f8;--muted:#9a9aa6;--grad:linear-gradient(100deg,#3b82f6,#9b72f2 55%,#f0708a)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(1040px,calc(100% - 36px));margin:0 auto}
-header{position:sticky;top:0;z-index:5;background:rgba(8,8,10,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
-.logo{width:30px;height:30px;flex:none}
-nav{display:flex;gap:26px;font-size:14px;color:var(--muted)}
-.btn{display:inline-block;padding:13px 24px;border-radius:99px;background:var(--text);color:var(--bg);font-weight:700}
+.wrap{width:min(1120px,calc(100% - 36px));margin:0 auto}
+header{position:fixed;top:12px;left:0;right:0;z-index:9}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 10px 0 18px;border:1px solid var(--line);border-radius:99px;background:rgba(14,14,18,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.brand svg{width:28px;height:28px}
+nav{display:flex;gap:28px;font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--text)}
+.btn{display:inline-block;padding:14px 26px;border-radius:99px;background:var(--text);color:var(--bg);font-weight:700;transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}
 .btn.ghost{background:none;color:var(--text);border:1px solid var(--line)}
-.hero{text-align:center;padding:96px 0 80px}
-.hero .logo{width:112px;height:112px;filter:drop-shadow(0 0 28px rgba(143,108,255,.55));animation:float 5s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-8px)}}
-h1{font-size:clamp(46px,10vw,88px);line-height:1.04;letter-spacing:-.04em;margin:26px 0 16px}
-.lead{max-width:560px;margin:0 auto;color:var(--muted);font-size:18px}
-.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
-section{padding:52px 0}
-h2{font-size:clamp(28px,5vw,40px);line-height:1.15;letter-spacing:-.02em;margin:0 0 22px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
-.card h3{margin:0 0 8px;font-size:18px}
+.nav .btn{padding:8px 18px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;min-height:100vh;padding:120px 0 60px;position:relative}
+.glow{position:absolute;width:520px;height:520px;border-radius:50%;background:var(--grad);filter:blur(140px);opacity:.2;right:-80px;top:16%;pointer-events:none;animation:drift 12s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-90px,60px) scale(1.15)}}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:13px;color:var(--muted)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--grad);box-shadow:0 0 12px #9b72f2;animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.3}}
+h1{font-size:clamp(44px,7.4vw,86px);line-height:1.03;letter-spacing:-.045em;margin:22px 0}
+h1 span,h2 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:520px;color:var(--muted);font-size:19px;margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.phone{position:relative;justify-self:center;width:min(320px,100%);height:620px;border-radius:48px;border:9px solid #17171c;outline:1px solid #34343d;background:#0a0a0d;display:flex;flex-direction:column;padding:20px 16px 16px;box-shadow:0 50px 100px rgba(0,0,0,.7),0 0 90px rgba(123,110,242,.18);animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+.bar{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.bar svg{width:22px;height:22px}
+.chat{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;overflow:hidden;padding:12px 0;font-size:14px}
+.me{align-self:flex-end;max-width:85%;background:#1d1d23;padding:10px 14px;border-radius:20px}
+.ai{max-width:95%;white-space:pre-line;min-height:24px}
+.field{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:99px;padding:8px 8px 8px 18px;color:var(--muted);font-size:14px}
+.field b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--text);color:var(--bg)}
+section{padding:80px 0}
+h2{font-size:clamp(32px,5vw,52px);line-height:1.1;letter-spacing:-.035em;margin:0 0 14px;text-align:center}
+.sub{text-align:center;color:var(--muted);margin:0 auto 40px;max-width:520px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.card{grid-column:span 2;position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;min-height:210px;transition:transform .3s,border-color .3s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--x,50%) var(--y,0),rgba(155,114,242,.2),transparent);opacity:0;transition:opacity .3s}
+.card:hover{transform:translateY(-5px);border-color:#43434f}
+.card:hover::before{opacity:1}
+.card.big{grid-column:span 3}
+.ico{font-size:30px;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+.card h3{margin:34px 0 8px;font-size:21px;letter-spacing:-.01em}
 .card p{margin:0;color:var(--muted);font-size:15px}
-.soon{text-align:center;padding:46px 22px}
-.soon p{color:var(--muted);margin:0 0 24px}
-.off{opacity:.65}
-footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);font-size:13px}
-@media(max-width:640px){nav{display:none}.hero{padding:64px 0 48px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{border-top:1px solid var(--line);padding-top:20px;counter-increment:s}
+.step::before{content:"0" counter(s);font-size:13px;color:var(--muted)}
+.step h3{margin:8px 0}
+.step p{margin:0;color:var(--muted)}
+.faq{max-width:720px;margin:0 auto}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-size:18px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--muted);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 18px;color:var(--muted)}
+.cta{position:relative;overflow:hidden;text-align:center;border:1px solid var(--line);border-radius:40px;padding:74px 22px;background:radial-gradient(120% 140% at 50% 120%,rgba(123,110,242,.38),transparent 62%),var(--card)}
+.cta svg{width:74px;height:74px}
+.cta h2{margin-top:18px}
+.off{opacity:.7}
+.off:hover{transform:none}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13px}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+  nav{display:none}
+  .hero{grid-template-columns:1fr;text-align:center;padding-top:118px}
+  .lead{margin:0 auto}
+  .actions{justify-content:center}
+  .phone{height:560px;margin-top:10px}
+  .card,.card.big{grid-column:span 6;min-height:0}
+  .steps{grid-template-columns:1fr}
+  section{padding:56px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs><linearGradient id="fl" gradientUnits="userSpaceOnUse" x1="3" y1="29" x2="29" y2="3"><stop stop-color="#3B82F6"/><stop offset=".55" stop-color="#9B72F2"/><stop offset="1" stop-color="#F0708A"/></linearGradient></defs>
-  <symbol id="apex" viewBox="0 0 32 32"><path fill="url(#fl)" d="M12 7C12 14 16 18 23 18C16 18 12 22 12 29C12 22 8 18 1 18C8 18 12 14 12 7ZM24 1.5C24 5.800 26.200 8 30.500 8C26.200 8 24 10.200 24 14.500C24 10.200 21.800 8 17.500 8C21.800 8 24 5.800 24 1.500ZM25 19.500C25 22.500 26.500 24 29.500 24C26.500 24 25 25.500 25 28.500C25 25.500 23.500 24 20.500 24C23.500 24 25 22.500 25 19.500Z"/></symbol>
+  <symbol id="apex" viewBox="0 0 32 32"><path fill="url(#fl)" d="M12 7C12 14 16 18 23 18C16 18 12 22 12 29C12 22 8 18 1 18C8 18 12 14 12 7ZM24 1.5C24 5.8 26.2 8 30.5 8C26.2 8 24 10.2 24 14.5C24 10.2 21.8 8 17.5 8C21.8 8 24 5.8 24 1.5ZM25 19.5C25 22.5 26.5 24 29.5 24C26.5 24 25 25.5 25 28.5C25 25.5 23.5 24 20.5 24C23.5 24 25 22.5 25 19.5Z"/></symbol>
 </svg>
 
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#"><svg class="logo"><use href="#apex"/></svg>Апекс ИИ</a>
-    <nav aria-label="Навигация"><a href="#features">Возможности</a><a href="#faq">Вопросы</a><a href="#download">Загрузка</a></nav>
-  </div>
-</header>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><svg><use href="#apex"/></svg>Апекс ИИ</a>
+  <nav aria-label="Навигация"><a href="#features">Возможности</a><a href="#how">Как это работает</a><a href="#faq">Вопросы</a></nav>
+  <a class="btn" href="#download">Скоро</a>
+</div></header>
 
 <main class="wrap">
   <div class="hero">
-    <svg class="logo" aria-hidden="true"><use href="#apex"/></svg>
-    <h1>Апекс ИИ</h1>
-    <p class="lead">Помощник для вопросов, учёбы, математики, новых идей и творчества. Обсуждай задачи, разбирайся в сложном и находи свои решения.</p>
-    <div class="actions"><a class="btn" href="#download">Узнать о запуске</a><a class="btn ghost" href="#features">Возможности</a></div>
+    <div class="glow"></div>
+    <div>
+      <span class="pill"><i></i>Скоро в RuStore</span>
+      <h1>Спроси. Пойми. <span>Создай.</span></h1>
+      <p class="lead">Апекс ИИ — помощник для вопросов, учёбы, математики, кода и новых идей. Всё в одном спокойном и удобном чате.</p>
+      <div class="actions"><a class="btn" href="#features">Что он умеет</a><a class="btn ghost" href="#faq">Частые вопросы</a></div>
+    </div>
+    <div class="phone" aria-label="Пример диалога">
+      <div class="bar"><svg><use href="#apex"/></svg>Апекс ИИ</div>
+      <div class="chat"><div class="me" id="q">Объясни, что такое проценты</div><div class="ai" id="a">Процент — это одна сотая часть числа. Например, 20% от 500 равно 100.</div></div>
+      <div class="field">Спросите Апекс ИИ<b>↑</b></div>
+    </div>
   </div>
 
   <section id="features">
-    <h2>Один помощник, много задач</h2>
-    <div class="grid">
-      <article class="card"><h3>Умное общение</h3><p>Обсуждай идеи, задавай вопросы и получай объяснения в диалоге.</p></article>
-      <article class="card"><h3>Математика и учёба</h3><p>Разбирай примеры и сложные темы по шагам.</p></article>
-      <article class="card"><h3>Творчество и изображения</h3><p>Исследуй идеи и создавай визуальные материалы с помощью ИИ.</p></article>
+    <h2 class="rv">Один помощник, <span>много задач</span></h2>
+    <p class="sub rv">Напиши обычными словами, что нужно сделать.</p>
+    <div class="bento">
+      <article class="card big rv"><div class="ico">✦</div><h3>Умное общение</h3><p>Обсуждай идеи, задавай вопросы и уточняй ответы прямо в диалоге.</p></article>
+      <article class="card big rv"><div class="ico">∑</div><h3>Математика и учёба</h3><p>Разбирай примеры и сложные темы по шагам, простыми словами.</p></article>
+      <article class="card rv"><div class="ico">&lt;/&gt;</div><h3>Код</h3><p>Ищи ошибки и разбирайся, как работает программа.</p></article>
+      <article class="card rv"><div class="ico">¶</div><h3>Тексты</h3><p>Письма, планы, перевод и редактура в нужном тоне.</p></article>
+      <article class="card rv"><div class="ico">◐</div><h3>Под тебя</h3><p>Темы оформления, шрифты и свои инструкции для ответов.</p></article>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2 class="rv">Три шага <span>до ответа</span></h2>
+    <p class="sub rv">Без сложных настроек.</p>
+    <div class="steps">
+      <div class="step rv"><h3>Войди</h3><p>Зарегистрируйся по почте и подтверди её кодом из письма.</p></div>
+      <div class="step rv"><h3>Спроси</h3><p>Напиши вопрос или прикрепи фото либо документ.</p></div>
+      <div class="step rv"><h3>Уточни</h3><p>Попроси объяснить проще, подробнее или по шагам.</p></div>
     </div>
   </section>
 
   <section id="faq">
-    <h2>Что важно знать</h2>
-    <div class="grid">
-      <article class="card"><h3>Где скачать?</h3><p>После публикации в RuStore здесь появится прямая кнопка загрузки.</p></article>
-      <article class="card"><h3>Приложение уже доступно?</h3><p>Публичной ссылки на карточку RuStore пока нет.</p></article>
-      <article class="card"><h3>Может ли ИИ ошибаться?</h3><p>Да. Апекс ИИ развивается, поэтому важную информацию стоит проверять.</p></article>
+    <h2 class="rv">Что важно знать</h2>
+    <div class="faq">
+      <details class="rv"><summary>Где скачать приложение?</summary><p>После публикации в RuStore здесь появится прямая кнопка загрузки.</p></details>
+      <details class="rv"><summary>Оно уже доступно?</summary><p>Публичной ссылки на карточку RuStore пока нет.</p></details>
+      <details class="rv"><summary>Может ли ИИ ошибаться?</summary><p>Да. Апекс ИИ развивается, поэтому важную информацию стоит проверять.</p></details>
     </div>
   </section>
 
   <section id="download">
-    <div class="card soon">
-      <h2>Скоро в RuStore</h2>
-      <p>Ссылка станет доступна после официальной публикации приложения.</p>
-      <span class="btn off">Ожидается публикация</span>
+    <div class="cta rv">
+      <svg><use href="#apex"/></svg>
+      <h2>Апекс ИИ <span>уже близко</span></h2>
+      <p class="sub">Ссылка появится после официальной публикации приложения.</p>
+      <span class="btn off">Скоро в RuStore</span>
     </div>
   </section>
 </main>
 
 <footer><div class="wrap">© 2026–2027 · Апекс ИИ<br>Экспериментальный ИИ может ошибаться. Проверяй важные ответы.</div></footer>
+
+<script>
+(function(){
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.card').forEach(function(c){
+    c.addEventListener('pointermove', function(e){
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--x', e.clientX - r.left + 'px');
+      c.style.setProperty('--y', e.clientY - r.top + 'px');
+    });
+  });
+  if(calm) return;
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(list){
+      list.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } });
+    }, {threshold:.12});
+    document.documentElement.classList.add('js');
+    document.querySelectorAll('.rv').forEach(function(n){ io.observe(n); });
+  }
+  var demo = [
+    ['Объясни, что такое проценты','Процент — это одна сотая часть числа. Например, 20% от 500 равно 100.'],
+    ['Составь план на вечер','18:00 — прогулка\n19:00 — учёба\n21:00 — фильм и отдых'],
+    ['Придумай название для проекта','Вот три варианта: «Вершина», «Искра» и «Орбита».']
+  ];
+  var q = document.getElementById('q'), a = document.getElementById('a'), n = 0;
+  function play(){
+    var d = demo[n++ % demo.length], i = 0;
+    q.textContent = d[0]; a.textContent = '…';
+    setTimeout(function type(){
+      a.textContent = d[1].slice(0, ++i);
+      if(i < d[1].length) setTimeout(type, 28); else setTimeout(play, 3200);
+    }, 800);
+  }
+  play();
+})();
+</script>
 </body>
 </html>
